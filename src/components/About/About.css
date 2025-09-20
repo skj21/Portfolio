@@ -1,0 +1,60 @@
+.about {
+  min-height: 100vh;
+  padding: 80px 20px;
+  text-align: center; /* center everything */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ scroll-margin-top: 80px;
+}
+
+.about-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: white;
+  text-align: center;
+
+   /* gradient effect */
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  /* glow effect */
+  text-shadow: 0 0 8px rgba(0, 114, 255, 0.3);
+}
+
+.about-emoji {
+  background: none;                 /* remove gradient */
+  -webkit-background-clip: unset;
+  -webkit-text-fill-color: initial; /* default emoji color */
+  text-shadow: none;                 /* no glow */
+  font-size: 2.3rem;                /* slightly smaller */
+  vertical-align: middle;           /* align with text */
+}
+.about-text {
+  max-width: 800px;   /* keeps text in a neat block */
+  margin: 0 auto;     /* centers horizontally */
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #dcdcdc;
+}
+
+
+/* ✅ Responsive (phones) */
+@media (max-width: 750px) {
+  .about-title {
+    font-size: 1.6rem;
+  }
+
+  .about-emoji {
+    font-size: 1.4rem;
+  }
+
+  .about-text {
+    font-size: 0.9rem;
+    line-height: 1.4;
+  }
+}
+

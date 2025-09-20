@@ -1,0 +1,34 @@
+/* 🌟 Common section style */
+section {
+  padding: 60px 20px;     /* equal spacing */
+  scroll-margin-top: 80px; /* fixes navbar overlap */
+  min-height: auto;      /* each fills screen */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Home */
+#home {
+  display: flex;
+}
+
+/* About */
+#about {
+  text-align: center;
+  color: white;
+}
+
+/* Skills */
+#skills {
+  text-align: center;
+  background-color: rgb(19, 21, 23);
+  color: #fff;
+}
+
+/* Projects */
+#projects {
+  text-align: center;
+  background-color: rgb(19, 21, 23);
+  color: #fff;
+}
