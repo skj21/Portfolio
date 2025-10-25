@@ -22,13 +22,13 @@ section {
 /* Skills */
 #skills {
   text-align: center;
-  background-color: rgb(19, 21, 23);
+  background-color: transparent;
   color: #fff;
 }
 
 /* Projects */
 #projects {
   text-align: center;
-  background-color: rgb(19, 21, 23);
+  background-color:transparent;
   color: #fff;
 }

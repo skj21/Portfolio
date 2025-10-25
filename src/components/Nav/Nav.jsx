@@ -48,7 +48,7 @@ let mobile=useRef()
         <a href="https://github.com/skj21" target="_blank" rel="noopener noreferrer">
           <FaGithub size={22} />
         </a>
-        <a href="http://www.linkedin.com/in/shashank-241881244" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.linkedin.com/in/shashankjha21/" target="_blank" rel="noopener noreferrer">
           <FaLinkedin size={22} />
         </a>
       </div>

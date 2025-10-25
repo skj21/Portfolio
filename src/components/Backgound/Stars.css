@@ -1,0 +1,44 @@
+.stars-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  z-index: -2; /* behind planets */
+  overflow: hidden;
+}
+
+.star {
+  position: absolute;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.8;
+}
+
+/* Shooting stars */
+.shooting-star {
+  position: absolute;
+  width: 2px; /* thin streak */
+  height: 100px; /* length of tail, JS can adjust */
+  background: linear-gradient(white, transparent); /* creates fading tail */
+  border-radius: 50%;
+  transform: rotate(45deg); /* diagonal motion */
+  opacity: 0.9;
+  animation-name: shoot;
+  animation-timing-function: linear;
+}
+
+@keyframes shoot {
+  0% {
+    transform: translate(0, 0) rotate(45deg);
+    opacity: 1;
+  }
+  80% {
+    opacity: 1; /* visible for most of movement */
+  }
+  100% {
+    transform: translate(800px, 400px) rotate(45deg); /* end point */
+    opacity: 0; /* fade out at end */
+  }
+}

@@ -3,6 +3,11 @@ import "./Home.css";
 import man from "../../assets/Images/man.png"
 import { Typewriter } from "react-simple-typewriter";
 function Home() {
+
+  const openResume = () => {
+  window.open("/resume.pdf", "_blank");
+};
+
   return (<div id="home">
   <div className="lefthome">
   <div className="homedetails">
@@ -20,7 +25,7 @@ function Home() {
               delaySpeed={1000}
       />
     </div>
-    <button>Resume</button>
+    <button className="resume-btn" onClick={openResume}>Resume</button>
   </div>
   
   </div>

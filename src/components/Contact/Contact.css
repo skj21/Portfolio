@@ -1,7 +1,7 @@
 .contact-section {
   text-align: center;
   padding: 80px 20px;
-  background:rgb(19, 21, 23);
+  background:transparent;
   color: #fff;
 }
 
@@ -29,7 +29,8 @@
 }
 
 .contact-card {
-  max-width: 500px;
+  max-width: 600px;
+  width: 60%;
   margin: 0 auto;
   padding: 25px;
   background: #161633;

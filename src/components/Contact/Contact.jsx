@@ -10,10 +10,10 @@ function Contact() {
 
     emailjs
       .sendForm(
-        "service_em44ltc",   // ✅ Your EmailJS Service ID
-        "template_salfled",   // ✅ Your EmailJS Template ID
+        "service_em44ltc",   //  EmailJS Service ID
+        "template_salfled",   // EmailJS Template ID
         form.current,
-        "SrD6qjrujJJd-pgas"    // ✅ Your EmailJS Public Key
+        "SrD6qjrujJJd-pgas"    //  EmailJS Public Key
       )
       .then(
         (result) => {
